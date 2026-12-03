@@ -1,0 +1,16 @@
+{
+  "name": "3d",
+  "version": "1.0.0",
+  "description": "[![3 December 2026 news image](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203)\r [![Rank](https://make.fun/badge/news-image-20261203/martinsmark/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203)\r [![Reward](https://make.fun/badge/news-image-20261203/martinsmark/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "sharp": "^0.35.6"
+  }
+}
